@@ -1,23 +1,24 @@
 [workspace]
 resolver = "2"
 members = [
-  "helix-core",
-  "helix-view",
-  "helix-term",
-  "helix-tui",
-  "helix-lsp-types",
-  "helix-lsp",
-  "helix-event",
-  "helix-dap",
-  "helix-loader",
-  "helix-vcs",
-  "helix-parsec",
-  "helix-stdx",
+  "hack-workspace",
+  "zeta-core",
+  "zeta-view",
+  "zeta-term",
+  "zeta-tui",
+  "zeta-lsp-types",
+  "zeta-lsp",
+  "zeta-event",
+  "zeta-dap",
+  "zeta-loader",
+  "zeta-vcs",
+  "zeta-parsec",
+  "zeta-stdx",
   "xtask",
 ]
 
 default-members = [
-  "helix-term"
+  "zeta-term"
 ]
 
 [profile.release]
@@ -32,9 +33,9 @@ opt-level = 3
 
 [profile.integration]
 inherits = "test"
-package.helix-core.opt-level = 2
-package.helix-tui.opt-level = 2
-package.helix-term.opt-level = 2
+package.zeta-core.opt-level = 2
+package.zeta-tui.opt-level = 2
+package.zeta-term.opt-level = 2
 
 [workspace.dependencies]
 tree-house = { version = "0.3.0", default-features = false }
@@ -58,7 +59,7 @@ version = "25.7.1"
 edition = "2021"
 authors = ["Blaž Hrastnik <blaz@mxxn.io>"]
 categories = ["editor"]
-repository = "https://github.com/helix-editor/helix"
-homepage = "https://helix-editor.com"
+repository = "https://github.com/binbandit/zeta"
+homepage = "https://github.com/binbandit/zeta"
 license = "MPL-2.0"
 rust-version = "1.82"
